@@ -1,0 +1,6 @@
+
+
+
+我知道了，应该是因为GPU的数量等等的问题
+
+CUDA_VISIBLE_DEVICES=1 nohup bash examples/ppo_trainer/qwen3B-instruct-GRPO.sh > /openbayes/home/AlphaAlign-Rubric/logs/qwen3B-instruct-GRPO-unevolve-1.log &
